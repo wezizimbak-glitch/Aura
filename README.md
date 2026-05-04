@@ -91,26 +91,6 @@ After installation, you'll get:
 - **Progress Bars**: React Circular Progressbar
 - **Desktop App**: Tauri
 
-## Utter Tab Features
-
-### Recording Interface
-- Start/stop recording with visual feedback
-- Real-time recording timer
-- Audio quality settings
-- Device selection
-
-### Recordings Management
-- View all recordings in a clean grid layout
-- Play recordings directly in the app
-- Recording metadata (duration, date, status)
-- Status badges (completed, processing, failed)
-
-### Analytics Dashboard
-- Recording statistics with circular progress bars
-- Activity charts showing recording patterns
-- Quick stats widgets
-- Performance metrics
-
 ## Design Features
 
 - **Dark/Light Mode**: Automatic theme switching
